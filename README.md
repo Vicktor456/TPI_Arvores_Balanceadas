@@ -167,6 +167,30 @@ py -m src.services.gerar_graficos
 
 Os gráficos de altura, rotações, recolorações, visitas médias e tempos são salvos em `testes/graficos`.
 
+## Organização dos arquivos
+
+```text
+.
+├── buscas/
+│   ├── buscas.py          # BFS e DFS
+│   ├── metricas.py        # Métricas dos caminhos e das buscas
+│   └── reconstrucao.py    # Reconstrução por predecessores
+├── grafo/
+│   ├── grafo.py           # Grafo e lista de adjacência
+│   └── prm/
+│       ├── amostragem.py  # Amostras de pontos livres
+│       ├── colisoes.py    # Verificação de colisão
+│       ├── construtor.py  # Construção do PRM
+│       └── vizinhos.py    # Seleção dos vizinhos mais próximos
+├── mapa/
+│   ├── ambiente.py       # Ambiente e obstáculos
+│   ├── seed.py           # Gerador aleatório reproduzível
+│   └── validacao.py      # Validação de conectividade do mapa
+├── testes/               # Testes automatizados
+├── Orientações/          # Enunciado e planejamento do trabalho
+└── visualizacao.py       # Interface gráfica e ponto de entrada
+```
+
 ## Equipe
 
 - Davi Vitor Santos Mota
